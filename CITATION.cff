@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "bcc-oran-agents: Budget-Carrying Certificates for Conformal Guarantees in O-RAN Agent Chains"
+version: 1.2.0
+date-released: 2026-12-04
+authors:
+  - family-names: Saydirasulov
+    given-names: Norkobil
+    orcid: "https://orcid.org/0009-0009-3883-9403"
+  - family-names: Cho
+    given-names: Young Im
+    orcid: "https://orcid.org/0000-0003-0184-7599"
+license: MIT
+repository-code: "https://github.com/saydirasulov-alt/bcc-oran-agents"
+keywords: [Open RAN, conformal prediction, risk certificate, multi-agent AI, fault localisation]

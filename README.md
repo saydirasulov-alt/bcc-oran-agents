@@ -22,7 +22,7 @@ python make_figs.py        # figures and numbers.json
 - `test_bcc_protocol.py`: unit tests, including unknown epoch, over-budget, exhausted budget and a three-agent check of Theorem 1.
 - `CHANGES.md`: what changed between versions and why, written before the run, with the outcome added after it.
 - `bcc_sim.py`: synthetic cell-outage generator (20 cells, 4 clusters, 4 KPIs), the two agents, the BCC receiver, the frozen and recalibrated joint baselines, the static Bonferroni split, the oracle-assisted stress-test upstream (U5).
-- `make_figs.py`: Figures 1-3 of the paper and the numbers quoted in the text.
+- `make_figs.py`: Figures 1-3 of the paper (vector SVG and PDF, and 600 dpi PNG) and the numbers quoted in the text.
 - `results.json`, `numbers.json`: outputs of the reported run; `results_seed7.json`: second seed; `results_v1_1.json`: the earlier design, kept for comparison.
 
 ## Notes

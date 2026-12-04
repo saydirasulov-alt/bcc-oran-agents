@@ -1,0 +1,28 @@
+{
+  "title": "bcc-oran-agents: Budget-Carrying Certificates for Conformal Guarantees in O-RAN Agent Chains",
+  "upload_type": "software",
+  "version": "1.2.0",
+  "access_right": "open",
+  "license": "MIT",
+  "description": "<p>Code and results for the paper <i>Budget-Carrying Certificates for Conformal Guarantees in O-RAN Agent Chains</i> (N. Saydirasulov and Y. I. Cho, ICAROB 2027).</p><p>Budget-Carrying Certificates (BCC) let a downstream agent set its own conformal level from the miscoverage budgets declared by upstream agents, so that a chain of independently updated agents keeps an end-to-end coverage guarantee. The archive contains the protocol module with unit tests, the synthetic O-RAN cell-outage simulation, the figure script, and the results of two seeds.</p>",
+  "creators": [
+    {
+      "name": "Saydirasulov, Norkobil",
+      "affiliation": "Gachon University",
+      "orcid": "0009-0009-3883-9403"
+    },
+    {
+      "name": "Cho, Young Im",
+      "affiliation": "Gachon University",
+      "orcid": "0000-0003-0184-7599"
+    }
+  ],
+  "keywords": [
+    "Open RAN",
+    "conformal prediction",
+    "risk certificate",
+    "multi-agent AI",
+    "fault localisation",
+    "Budget-Carrying Certificates"
+  ]
+}

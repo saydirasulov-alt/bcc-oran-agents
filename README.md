@@ -28,7 +28,7 @@ python make_figs.py        # figures and numbers.json
 ## Notes
 
 - "Candidate cells passed to Agent 2" (Figure 3) is a workload proxy: Agent 2 evaluates its full model on every case, and no runtime is measured.
-- Models are trained once on 20,000 cases; every repeat draws three disjoint samples from a separate pool of 60,000: 1,000 calibration cases for Agent 1, 1,000 for Agent 2 and 5,000 test cases. Joint thresholds use Agent 2's sample with the upstream threshold held fixed, which is exactly valid. Standard errors are over the 400 repeats, for the fixed models and pool.
+- Models are trained once on 20,000 cases; every repeat draws three disjoint samples from a separate pool of 60,000: 1,000 calibration cases for Agent 1, 1,000 for Agent 2 and 5,000 test cases. Joint thresholds use Agent 2's sample with the upstream threshold held fixed. When more than a share alpha of that sample are upstream misses, no finite joint threshold exists and the joint chain cannot reach the target (U4). Standard errors are over the 400 repeats, for the fixed models and pool.
 - The evaluation is a proof of concept: no RIC, A1 or E2 interface is implemented.
 
 ## Citation

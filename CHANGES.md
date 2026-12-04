@@ -10,8 +10,10 @@ Design changes, each answering a point of the second review:
    argument did not apply exactly. In v1.2 every repeat draws three disjoint samples from the pool:
    1,000 calibration cases of Agent 1, 1,000 calibration cases of Agent 2, 5,000 test cases.
    The upstream threshold uses the first sample only; the joint thresholds use the second sample
-   with the upstream threshold held fixed, which is exactly valid. This is also the setting of the
-   paper: every agent stores its own calibration scores.
+   with the upstream threshold held fixed, so the split-conformal argument applies to the joint score;
+   when more than a share alpha of the second sample are upstream misses, no finite joint threshold
+   exists (this happens at U4). This is also the setting of the paper: every agent stores its own
+   calibration scores.
 2. Exact certificate of the stress-test agent U5. In v1.1 it missed with probability
    alpha_1/(1 - alpha_2) on the cases the downstream agent accepts, which gives a miss probability
    between alpha_1 and alpha_1 (1 + 1/((n+1)(1 - alpha_2))). In v1.2 the rate is alpha_1 divided by
@@ -49,3 +51,6 @@ The BCC guarantee is marginal over calibration draws: the share of repeats with 
 
 Seed 7 gives the same pattern: frozen 0.892-0.838 after a certificate change, BCC 0.914-0.920 and 0.900 / 0.901 at
 U4 / U5, price of modularity up to 30%, 43% fewer candidates for 19% larger sets.
+
+Check added after the second review (instrumented run, seed 20261204): the stress-test agent U5 misses
+with rate 0.0599 (standard error 0.0002) over the 400 repeats, against its certificate 0.06.

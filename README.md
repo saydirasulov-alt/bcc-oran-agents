@@ -1,5 +1,7 @@
 # bcc-oran-agents
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24837836.svg)](https://doi.org/10.5281/zenodo.24837836)
+
 Code and results for the paper **Budget-Carrying Certificates for Conformal Guarantees in O-RAN Agent Chains** (N. Saydirasulov and Y. I. Cho, ICAROB 2027).
 
 Budget-Carrying Certificates (BCC) let a downstream agent set its own conformal level from the miscoverage budgets declared by upstream agents, so that a chain of independently updated agents keeps an end-to-end coverage guarantee.
@@ -33,11 +35,14 @@ python make_figs.py        # figures and numbers.json
 
 ## Citation
 
+Code archive (v1.2.0): https://doi.org/10.5281/zenodo.24837836 (all versions: https://doi.org/10.5281/zenodo.24837835).
+
+
 ```
 @misc{saydirasulov2027bcc,
   title  = {Budget-Carrying Certificates for Conformal Guarantees in O-RAN Agent Chains},
   author = {Saydirasulov, Norkobil and Cho, Young Im},
   year   = {2027},
-  note   = {ICAROB 2027. Code: https://github.com/saydirasulov-alt/bcc-oran-agents}
+  note   = {ICAROB 2027. Code: https://github.com/saydirasulov-alt/bcc-oran-agents, doi:10.5281/zenodo.24837836}
 }
 ```
